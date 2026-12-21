@@ -12,7 +12,7 @@ export const APP_CONFIG = {
 
 // Gemini AI Configuration
 export const AI_CONFIG = {
-  apiKey: 'AIzaSyC7Widicgo-woyWRJNx73WEXDJtzzL-Ktc',
+  apiKey: 'needgeminiapikey',
   model: 'gemini-1.5-flash',
   baseUrl: 'https://generativelanguage.googleapis.com/v1beta',
   maxTokens: 1024,
